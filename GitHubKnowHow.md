@@ -3,7 +3,6 @@
 https://help.github.com/en/github/using-git/setting-your-username-in-git
 https://askubuntu.com/questions/206449/git-config-global-file-remove-settings
 
-
 mkdir gipsz_jakab
 
 cd gipsz_jakab
@@ -18,7 +17,7 @@ git config --list
 
 git status
 
-git add <>
+git add <fileok, könyvtárak>
 
 git status
 
