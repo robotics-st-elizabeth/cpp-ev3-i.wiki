@@ -5,11 +5,10 @@ https://askubuntu.com/questions/206449/git-config-global-file-remove-settings
 
 
 mkdir gipsz_jakab
+
 cd gipsz_jakab
 
-
 git clone <repository>
-
 
 git config user.name gipszjakab
 
