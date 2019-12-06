@@ -7,7 +7,7 @@ mkdir gipsz_jakab
 
 cd gipsz_jakab
 
-git clone <repository>
+git clone [repository link, a GitHub oldalon a repódban megnyomod a zöld "Clone or download" gomot, majd a "vágólapra másol" ikont, itt meg jobb klikk és "Paste"]
 
 git config user.name gipszjakab
 
